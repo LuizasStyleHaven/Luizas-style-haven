@@ -1,0 +1,147 @@
+*
+  {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+}
+html {
+     scroll-behavior: smooth;
+}
+body {
+     font-family: Arial, sans-serif;
+     background-color: #F4F7FB;
+     color: #333333;
+}
+
+header {
+     background-color: #102A56;
+     color: white;
+     padding: 20px 8%;
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+}
+nav a {
+     color: white;
+     text-decoration: none;
+     margin-left: 20px;
+}
+nav a:hover {
+     color: #D9B76E;
+}
+hero {
+     text-align: center;
+     padding: 100px 20px;
+     background-color: #E5ECF6;
+} 
+
+.welcome {
+     color: #B28B43;
+     letter-spacing: 4px;
+     font-weight: bold;
+}
+.hero h1 {
+     color: #102A56;
+     font-size: 46px;
+     margin: 20px 0;
+}
+.hero p {
+     margin-bottom: 25px;
+}
+.shop-button {
+     display: inline-block;
+     background-color: #102A56;
+     color: white;
+     padding: 14px 30px;
+     text-decoration: none;
+     border-radius: 5px;
+}
+
+.shop {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.shop h2,
+.about h2,
+.contact h2 {
+      color: #102A56;
+      font-size: 30px;
+      margin-bottom: 15px;
+
+}
+.products {
+      display: grid;
+      grid-template-columns: repeat(2,
+1fr);
+      gap: 25px;
+      margin-top: 35px;
+}
+.products {
+      display: grid;
+      grid-template-columns: repeat(2,
+1fr);
+      gap: 25px;
+      margin-top: 35px;
+}
+.product {
+      background-color: white;
+      padding: 30px 20px;
+      border-radius: 10px;
+      box-shadow: 0 3px 12px #00000010;
+}
+.product-icon {
+      font-size: 55px;
+      margin-bottom: 15px;
+}
+.product h3 {
+      color: #102A56;
+      margin-bottom: 12px;
+}
+.product p {
+      margin-bottom: 20px;
+}
+.order-button {
+      background-color: #168B52;
+      color: white;
+      border: none;
+      padding: 12px 18px;
+      border-radius: 5px;
+      cursor: pointer ;
+}
+.order-button:hover {
+     background-color: #106B3E;
+}
+.about,
+.contact {
+      text-align: center;
+      padding: 65px 10%;
+}
+.about {
+      background-color: #E5ECF6;
+}
+.contact p {
+      margin-bottom: 20px;
+}
+footer {
+      background-color: #102A56;
+      color: white;
+      text-align: center;
+      padding: 22px;
+}
+@media (max-width: 650px) {
+      header {
+           flex-direction: column;
+           gap: 20px;
+      }
+      nav a {
+           margin: 0 6px;
+           font-size: 14px;
+      }
+     .hero h1 {
+           font-size: 32px;
+     }
+      .products {
+           grid-template-columns: 1fr;
+      }
+ }
